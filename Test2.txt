@@ -1,7 +1,3 @@
-Master2
-i am Master
-i am Payment
-
-Login2
-i am Master
+i am master
 i am login
+
