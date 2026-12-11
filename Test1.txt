@@ -2,6 +2,7 @@
 I am Master
 I am login
 I am payment
+I am Signout
 
 I am master
 I am login
